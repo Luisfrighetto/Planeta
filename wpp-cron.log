@@ -1,0 +1,12 @@
+  File "/home/tanialuis/wpp/wpp.py", line 369
+    def run_sequence(self, sources: list[str]):
+                                               ^
+IndentationError: unindent does not match any outer indentation level
+  File "/home/tanialuis/wpp/wpp.py", line 369
+    def run_sequence(self, sources: list[str]):
+                                               ^
+IndentationError: unindent does not match any outer indentation level
+Traceback (most recent call last):
+  File "/home/tanialuis/wpp/wpp.py", line 10, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'

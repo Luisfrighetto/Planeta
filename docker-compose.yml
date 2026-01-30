@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  wpp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: wpp-container
+    volumes:
+      # Montar o diretório de trabalho para persistir dados
+      - ./Pictures:/app/Pictures
+      # Montar o código para desenvolvimento
+      - ./wpp.py:/app/wpp.py
+    environment:
+      - PYTHONUNBUFFERED=1
+    # Manter o container rodando para shell interativo
+    stdin_open: true
+    tty: true
+    # Comando padrão: manter container rodando
+    command: tail -f /dev/null
